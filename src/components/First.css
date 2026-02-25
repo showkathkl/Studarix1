@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+
+  --blue: #2563eb;
+  --cyan: #06b6d4;
+  --indigo: #4f46e5;
+
+  --text-main: #0f172a;
+  --text-soft: #64748b;
+
+}
+
+
+/* GLOBAL */
+
+body {
+
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+
+  background:
+    radial-gradient(circle at top left,#e0f2fe,transparent),
+    radial-gradient(circle at top right,#eef2ff,transparent),
+    #f8fafc;
+
+}
+
+.home {
+  min-height: 100vh;
+}
+
+
+
+/* NAVBAR */
+
+.navbar {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 50px;
+
+  background: rgba(255,255,255,0.7);
+
+  backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 44px;
+  width: 150px;
+}
+
+.brand {
+  margin-left: 12px;
+}
+
+.brand-name {
+
+  font-size: 20px;
+  font-weight: 600;
+
+  background: linear-gradient(90deg,var(--blue),var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+
+.brand-sub {
+
+  font-size: 12px;
+  color: var(--text-soft);
+
+}
+
+
+/* NAV RIGHT */
+
+.nav-right {
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+}
+
+.user-status {
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--text-soft);
+
+}
+
+.status-dot {
+
+  width: 8px;
+  height: 8px;
+
+  background: linear-gradient(90deg,#22c55e,#4ade80);
+
+  border-radius: 50%;
+
+}
+
+
+/* BUTTONS */
+
+.login-button {
+
+  background: linear-gradient(90deg,var(--blue),var(--cyan));
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 18px;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+}
+
+.register-button {
+
+  background: white;
+
+  border: 1px solid rgba(0,0,0,0.08);
+
+  padding: 8px 18px;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+}
+
+
+/* HERO */
+
+.hero {
+
+  padding: 120px 20px 80px;
+
+  text-align: center;
+
+}
+
+.hero h1 {
+
+  font-size: 54px;
+
+  background: linear-gradient(90deg,var(--blue),var(--indigo),var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+
+.hero p {
+
+  font-size: 20px;
+  color: var(--text-soft);
+
+  max-width: 700px;
+  margin: auto;
+
+}
+
+.hero-buttons {
+
+  margin-top: 24px;
+
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+
+}
+
+.primary-button {
+
+  background: linear-gradient(90deg,var(--blue),var(--cyan));
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 24px;
+
+  border-radius: 999px;
+
+}
+
+.secondary-button {
+
+  background: white;
+
+  border: 1px solid rgba(0,0,0,0.1);
+
+  padding: 10px 24px;
+
+  border-radius: 999px;
+
+}
+
+
+/* PORTALS */
+
+.portal-section {
+
+  padding: 80px 60px;
+
+}
+
+.portal-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 24px;
+
+}
+
+.portal-card {
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 28px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+  transition: 0.3s;
+
+}
+
+.portal-card:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow: 0 20px 50px rgba(37,99,235,0.15);
+
+}
+
+.portal-card h3 {
+
+  font-size: 20px;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* ADMIN ICON UNDER HEADING */
+
+.portal-icon {
+
+  width: 100px;
+  height: 100px;
+
+  margin: 10px auto;
+
+  display: block;
+
+}
+
+.portal-card p {
+
+  color: var(--text-soft);
+
+}
+
+.portal-card button {
+
+  margin-top: 14px;
+
+  background: linear-gradient(90deg,var(--blue),var(--cyan));
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 18px;
+
+  border-radius: 999px;
+
+}
+
+
+/* FEATURES */
+
+.features {
+
+  padding: 80px 60px;
+
+}
+
+.feature-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 24px;
+
+}
+
+.feature-card {
+
+  background: white;
+
+  padding: 24px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+
+}
+
+
+/* FOOTER */
+
+.footer {
+
+  padding: 30px;
+
+  text-align: center;
+
+  color: var(--text-soft);
+
+}
+.logo-block {
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.logo-tagline {
+
+  font-size: 12px;
+  color: #64748b;
+
+}
+
+.stats-section {
+
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+
+  padding: 60px;
+
+}
+
+.stat-card {
+
+  background: white;
+
+  padding: 25px 40px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+
+}
+
+.stat-card h2 {
+
+  color: #2563eb;
+  margin: 0;
+
+}
+
+.mission-section {
+
+  text-align: center;
+
+  padding: 80px;
+
+}
